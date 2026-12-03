@@ -1,0 +1,82 @@
+{
+  "pets": [
+    {
+      "id": "one-room-pet",
+      "name": "大肥鱼",
+      "size": 330,
+      "display": "desktop",
+      "whisperEnabled": false,
+      "balanceEnabled": false,
+      "workStatusEnabled": false,
+      "fixedEnabled": false,
+      "position": {
+        "corner": "bottom-right",
+        "marginX": 18,
+        "marginY": 8
+      }
+    }
+  ],
+  "animations": {
+    "idle": [
+      "idle"
+    ],
+    "turn": [
+      "stand"
+    ],
+    "drag": [
+      "stand"
+    ],
+    "clicks": [
+      "wave",
+      "happy"
+    ],
+    "moves": {
+      "default": {
+        "minDist": 24,
+        "maxDist": 64,
+        "margin": 14,
+        "leadSec": 0.05,
+        "tailSec": 0.05
+      },
+      "actions": [
+        {
+          "name": "walk"
+        }
+      ]
+    },
+    "sleep": [
+      {
+        "start": [
+          "lie"
+        ],
+        "loop": [
+          "sleep"
+        ],
+        "end": [
+          "sit"
+        ]
+      }
+    ],
+    "categories": [
+      {
+        "id": "园中日常",
+        "weight": 1,
+        "actions": [
+          "sit",
+          "water",
+          "tired"
+        ]
+      }
+    ],
+    "events": {
+      "balance": [
+        "stand"
+      ]
+    }
+  },
+  "animationWeights": {
+    "idle": 55,
+    "turn": 8,
+    "move": 18
+  }
+}
