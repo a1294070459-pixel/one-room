@@ -1,0 +1,8 @@
+.local/
+node_modules/
+*.tmp
+__pycache__/
+.env
+
+
+presets/dsh-pet/assets/

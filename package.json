@@ -1,0 +1,29 @@
+{
+  "name": "one-room-kit",
+  "version": "1.1.1",
+  "private": true,
+  "type": "module",
+  "description": "同窗 · 一个身份、几个窗口",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "start": "node sample/server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "yard": "node sample/server.mjs --yard",
+    "assets": "node tools/use-assets.mjs"
+  },
+  "peerDependencies": {
+    "dsh-world": "0.8.5"
+  },
+  "peerDependenciesMeta": {
+    "dsh-world": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "dsh-world-room": "^0.1.0",
+    "dsh-pet": "0.4.9"
+  }
+}
